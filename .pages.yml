@@ -34,13 +34,11 @@ content:
     description: Artwork image displayed in the gallery.
   - name: additional_images
     label: Additional artwork images (optional)
-    type: list
+    type: image
     description: Add extra views or close-ups. The main image remains the gallery thumbnail and first enlarged image.
       Extra photos appear only in the enlarged viewer. Drag to reorder.
-    field:
-      name: image
-      label: Additional image
-      type: image
+    options:
+      multiple: true
   - name: year
     label: Year (optional)
     type: string
@@ -94,13 +92,11 @@ content:
     description: Artwork image displayed in the gallery.
   - name: additional_images
     label: Additional artwork images (optional)
-    type: list
+    type: image
     description: Add extra views or close-ups. The main image remains the gallery thumbnail and first enlarged image.
       Extra photos appear only in the enlarged viewer. Drag to reorder.
-    field:
-      name: image
-      label: Additional image
-      type: image
+    options:
+      multiple: true
   - name: year
     label: Year (optional)
     type: string
@@ -154,13 +150,11 @@ content:
     description: Artwork image displayed in the gallery.
   - name: additional_images
     label: Additional artwork images (optional)
-    type: list
+    type: image
     description: Add extra views or close-ups. The main image remains the gallery thumbnail and first enlarged image.
       Extra photos appear only in the enlarged viewer. Drag to reorder.
-    field:
-      name: image
-      label: Additional image
-      type: image
+    options:
+      multiple: true
   - name: year
     label: Year (optional)
     type: string
@@ -214,13 +208,11 @@ content:
     description: Artwork image displayed in the gallery.
   - name: additional_images
     label: Additional artwork images (optional)
-    type: list
+    type: image
     description: Add extra views or close-ups. The main image remains the gallery thumbnail and first enlarged image.
       Extra photos appear only in the enlarged viewer. Drag to reorder.
-    field:
-      name: image
-      label: Additional image
-      type: image
+    options:
+      multiple: true
   - name: year
     label: Year (optional)
     type: string
