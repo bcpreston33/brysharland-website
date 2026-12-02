@@ -1,8 +1,13 @@
 ---
 title: End of Fall Art Exhibit
 category: Exhibition / Show
-description: Come see some of my queer artwork at a show at Revolutions Salon!
+description: >-
+  Come see some of my queer artwork at a show at Revolutions Salon Saturday,
+  December 5th • 7PM!
 full_text: >-
+  Saturday, December 5th • 7 PM
+
+
   Come see some of my queer artwork at a show at Revolutions Salon. My work is
   featured along with other local artists and there will be refreshments, wine
   and live music. So come see me and meet the other artists & pick up a new
