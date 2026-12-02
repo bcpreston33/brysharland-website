@@ -9,5 +9,6 @@ full_text: >-
   original piece!! Everything is for sale :)
 click_behavior: popup
 icon: None
+image: /assets/uploads/419958595_1423997441804936_785396584118210369_n.jpg
 link: https://www.facebook.com/events/15-fireworks-circle-bridgewater-ma/end-of-fall-art-exhibit/1706806954369370/
 ---
