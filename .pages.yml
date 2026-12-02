@@ -1297,7 +1297,7 @@ content:
   - name: gallery_hover_text
     label: Portrait rollover name color (hex)
     type: string
-    description: Text color for artwork titles displayed over the image on hover. Example: #000000.
+    description: "Text color for artwork titles displayed over the image on hover. Example: #000000."
 - name: navigation-footer
   label: Navigation & Footer
   type: file
