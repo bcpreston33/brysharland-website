@@ -47,5 +47,10 @@
    }else if(link){const a=document.createElement('a');a.href=link;text(a,'VIEW ARTWORK');content.append(a);}card.append(media,content);host.querySelector('.bry-featured-grid').append(card);
   }
   host.hidden=!host.querySelector('.bry-featured-card');
+  // Featured cards are inserted above #work after the initial page/anchor load.
+  // Re-align the gallery once that layout change is complete.
+  if(!host.hidden&&location.hash==='#work'){
+   requestAnimationFrame(()=>document.querySelector('#work')?.scrollIntoView({block:'start'}));
+  }
  }catch(e){console.warn('Featured updates unavailable',e);host.hidden=true}
 })();
