@@ -10,6 +10,15 @@
  const safeImage=s=>typeof s==='string'&&/^\/?assets\/uploads\/[^?#]+$/i.test(s)?'/'+s.replace(/^\/+/,''):null;
  const safeLink=s=>typeof s==='string'&&(/^(https?:\/\/)/i.test(s)||/^\/?[a-z0-9/_-]+\.html(?:#[\w-]+)?$/i.test(s))?s:null;
  const text=(el,t)=>{el.textContent=t||'';return el};
+ const addArrow=el=>{
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('class','bry-arrow');svg.setAttribute('viewBox','0 0 24 24');
+  svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','2.5');
+  svg.setAttribute('fill','none');svg.setAttribute('stroke-linecap','square');
+  svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');
+  const path=document.createElementNS('http://www.w3.org/2000/svg','path');
+  path.setAttribute('d','M5 19 L19 5 M7 5 H19 V17');svg.append(path);el.append(svg);
+ };
  try{
   const [art,news,cfg]=await Promise.all([load('assets/artwork.json'),load('assets/news.json'),load('assets/featured-home.json')]);
   const duration=days(cfg.default_days,30);
@@ -43,8 +52,8 @@
    const description=String(x.description||'').trim();
    if(description&&!/^description goes here\.?$/i.test(description)){text(p,description);content.append(p)}
    content.append(kicker,h,p);if(kind==='news'){
-    const a=document.createElement('a');a.href='#news';a.dataset.bryNewsIndex=String(news.indexOf(x));text(a,'READ MORE');content.append(a);
-   }else if(link){const a=document.createElement('a');a.href=link;text(a,'VIEW ARTWORK');content.append(a);}card.append(media,content);host.querySelector('.bry-featured-grid').append(card);
+    const a=document.createElement('a');a.href='#news';a.dataset.bryNewsIndex=String(news.indexOf(x));text(a,'READ MORE');addArrow(a);content.append(a);
+   }else if(link){const a=document.createElement('a');a.href=link;text(a,'VIEW ARTWORK');addArrow(a);content.append(a);}card.append(media,content);host.querySelector('.bry-featured-grid').append(card);
   }
   host.hidden=!host.querySelector('.bry-featured-card');
   // Featured cards are inserted above #work after the initial page/anchor load.
