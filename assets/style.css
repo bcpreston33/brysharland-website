@@ -417,3 +417,9 @@ body[data-category="queer"] .gallery .art .info strong,
 body[data-category="star-wars"] .gallery .art .info strong,
 body[data-category="various"] .gallery .art .info strong{font-size:19px!important;text-align:left}
 }
+
+/* Gallery spacing: use the same CMS-controlled gap horizontally and vertically at every viewport width. */
+body[data-category] .gallery{
+  column-gap:var(--gallery-masonry-gap,20px)!important;
+  row-gap:var(--gallery-masonry-gap,20px)!important;
+}
