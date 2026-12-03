@@ -197,3 +197,7 @@ html body > header{border-bottom:2px solid #a435ff!important}
 html body > footer{border-top:2px solid #a435ff!important}
 html body header nav a[aria-current="page"]:not(:last-child){color:var(--yellow,#f5f323)!important}
 @media(max-width:600px){.bry-news-archive-entry img{width:58px;height:58px}.bry-news-archive-hint{font-size:10px}.bry-featured-card[data-kind="news"] .bry-featured-content h2{max-width:115%!important}}
+
+
+/* Shared external-link arrow: inline SVG inherits the surrounding text color and scales with its type. */
+.bry-arrow{display:inline-block;width:.86em;height:.86em;max-width:none;vertical-align:-.08em;margin-left:.28em;stroke:currentColor;stroke-width:2.5;fill:none;flex:none;overflow:visible}
