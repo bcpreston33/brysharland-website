@@ -837,3 +837,12 @@ for target in DIST.glob('*.html'):
     if 'assets/accessibility.css' not in page:
         page=page.replace('</head>','<link rel="stylesheet" href="assets/accessibility.css"></head>',1)
     target.write_text(page,encoding='utf-8')
+
+
+# Replace diagonal text arrows with the shared scalable SVG graphic.
+# This runs after all CMS-driven and template-generated HTML has been assembled.
+BRY_ARROW_MARKUP = '<svg class="bry-arrow" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="square" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M5 19 L19 5 M7 5 H19 V17" /></svg>'
+for target in DIST.glob('*.html'):
+    page = target.read_text(encoding='utf-8')
+    page = page.replace('↗', BRY_ARROW_MARKUP).replace('→', BRY_ARROW_MARKUP)
+    target.write_text(page, encoding='utf-8')
