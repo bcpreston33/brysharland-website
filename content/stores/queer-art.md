@@ -1,6 +1,6 @@
 ---
 title: Star Wars Art
 image: /assets/uploads/Star Wars/Ahsoka-Lothal-LR.jpg
-url: https://www.artpal.com/BrySharland
+url: bry-sharland-star-wars-store.square.site
 visible: true
 ---
