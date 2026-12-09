@@ -11,4 +11,5 @@ description: Great grandson of Luke Skywalker. Older brother of Kol Skywalker, a
   S’aa.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/nat-skywalker/A4BAQ6ZC5IHMQ42LCTJZFREX
 ---
