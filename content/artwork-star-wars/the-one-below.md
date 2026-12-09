@@ -9,4 +9,5 @@ description: The beautiful Yaddle, an enigma criminally ignored in the prequels 
   pencils.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/the-one-below/GFVJWU5NBHZCY63IBC2JAHI6
 ---
