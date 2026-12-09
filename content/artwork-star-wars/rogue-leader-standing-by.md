@@ -8,4 +8,5 @@ dimensions: ''
 description: One of my great child heroes, Commander Wedge Antilles.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/rogue-leader-standing-by/6YVJBA7USSQUPYGTPBIRVLB4
 ---
