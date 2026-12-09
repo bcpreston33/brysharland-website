@@ -11,4 +11,5 @@ featured: false
 order: ''
 additional_images:
 - /assets/uploads/Star Wars/star-wars-full-cover-4-lr.jpg
+print_url: https://bry-sharland-star-wars-store.square.site/product/star-wars-reexpanded-novel-tales-from-life-day-front-cover/MF3RCPXVDVWHE2NPROS7ANH2
 ---
