@@ -9,4 +9,5 @@ description: “The one with the rancor tooth lightsaber.” Tenel Ka Djo. Mothe
   and a Hapes Prince. One arm. Total badass.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/tenel-ka-djo/VGAYIBZQ2HIZGG2GX5XMW36T
 ---
