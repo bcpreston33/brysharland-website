@@ -9,4 +9,5 @@ description: This is my play on Drew Struzan’s A New Hope Special Edition Post
   have been the main characters of the sequel trilogy, Jaina and Jacen Solo.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/jacen-and-jaina/IRU75ZCCJFS2W7RSA5RAWHEG
 ---
