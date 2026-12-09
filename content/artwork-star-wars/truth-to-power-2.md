@@ -8,4 +8,5 @@ dimensions: ''
 description: Chief of State Mon Mothma Speaking out against Emperor Palpatine
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/truth-to-power-2/VFOLTDXO2EWJT3HEAK7TPK4J
 ---
