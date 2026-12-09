@@ -9,4 +9,5 @@ description: Saba Sebatyne, the mighty Barabel Jedi Master of Princess Leia, tak
   of the Jedi.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/thisss-one-would-like-a-word-abeloth/GM6WCZKMQOLAZIN6N6ALK4RR
 ---
