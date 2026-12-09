@@ -41,6 +41,7 @@ for p in sorted(p for folder in ('artwork-portraits','artwork-queer','artwork-st
     image=image.lstrip('/')
     item={k:str(obj.get(k) or '') for k in ('title','category','year','medium','dimensions','description')}
     item['print_url']=str(obj.get('print_url') or '').strip()
+    item['original_url']=str(obj.get('original_url') or '').strip()
     item['additional_images']=[str(v).lstrip('/') for v in (obj.get('additional_images') or []) if isinstance(v,str) and str(v).startswith(('/assets/uploads/','assets/uploads/'))]
     item['category']=category
     item['image']=image
