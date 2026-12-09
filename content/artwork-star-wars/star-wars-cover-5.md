@@ -14,4 +14,5 @@ featured: false
 order: ''
 additional_images:
 - /assets/uploads/Star Wars/star-wars-full-cover-5-lr.jpg
+print_url: https://bry-sharland-star-wars-store.square.site/product/star-wars-tales-from-the-jedi-academy-front-cover/WDIFRIZU3JNXTOGXJSTBVFZK
 ---
