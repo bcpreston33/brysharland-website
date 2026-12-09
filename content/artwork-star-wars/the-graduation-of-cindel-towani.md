@@ -17,4 +17,5 @@ description: 'Cindel, to me, is the bravest most incredible hero of Star Wars. H
   the wonderful child actress that played Cindel.'
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/the-graduation-of-cindel-towani/PJNRZRLNJGB7GRZDSVGTVP2E
 ---
