@@ -11,4 +11,5 @@ description: T’ra Saa, the Shapeshifting Neti Jedi Master. Survivor of the Sta
   would be her after Episode III, after marrying Master Tholme. Polychromos pencils on toned tan paper.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/t-ra-saa/F5B3Z5OEI4DRZJC4UONAKHOZ
 ---
