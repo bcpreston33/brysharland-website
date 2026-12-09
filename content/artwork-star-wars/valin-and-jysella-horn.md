@@ -10,4 +10,5 @@ description: The Jedi children of Corran Horn and Mirax Terrik Horn, and grandch
   the beloved original EU stories.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/valin-and-jysella-horn/BMJGLSMRFBDL5Z5TLPHFIZRD
 ---
