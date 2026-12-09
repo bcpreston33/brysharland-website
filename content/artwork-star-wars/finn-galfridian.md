@@ -10,4 +10,5 @@ description: I obviously have a thing for orange lightsabers. Poor Finn, his sto
   just like, ya know, the entirety of Marvel, or The Legend of Zelda, or Star Trek, and continue the original EU story.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/finn-galfridian/ZSJRUN57I3NPFEAPHANGL5RG
 ---
