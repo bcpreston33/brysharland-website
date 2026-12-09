@@ -11,4 +11,5 @@ description: She was a Toprawan A-wing pilot that did make it into Return of the
   helped defeat the Imperial fleet at Endor. Keep fighting, don’t let them take away our rights and existence.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/sila-kott/DJ2RFN7ZQDQ62MUYE5YFYJ2T
 ---
