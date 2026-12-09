@@ -9,4 +9,5 @@ description: Chewbacca brings Yoda’s dear Kybuck to visit on Dagobah. A rare m
   times.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/hello-old-friend-so-long-has-it-been-/6XM3RVRPXSBFW5SXDAB3TCNH
 ---
