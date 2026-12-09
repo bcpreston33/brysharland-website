@@ -12,5 +12,5 @@ description: >-
   ever, so I had to draw it. I did take the liberty of adding Mara’s lightsaber
   crystal around Luke’s neck, as a reminder of his dear wife whose spirit helped
   in this ethereal battle.
-print_url: https://bry-sharland-star-wars-store.square.site/product/darth-krayt-and-luke-skywalker-vs-abeloth/LKLW7PCHIIHHXSESH6M6KEBG?cp=true&sa=false&sbp=false&q=false&category_id=AAVQ5JUCIVUEA3MGJ426G4OX
+print_url: https://bry-sharland-star-wars-store.square.site/product/darth-krayt-and-luke-skywalker-vs-abeloth/LKLW7PCHIIHHXSESH6M6KEBG
 ---
