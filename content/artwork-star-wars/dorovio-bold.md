@@ -18,5 +18,5 @@ description: >-
   systems to join the alliance. Outside her cockpit you can see Home One and the
   Liberty. She was played by Vivienne Chandler, an actress known for A Clockwork
   Orange.
-print_url: https://bry-sharland-star-wars-store.square.site/product/dorovio-bold/BM4JRTY77OZK5HF7EMC4RUBA?cp=true&sa=false&sbp=false&q=false&category_id=AAVQ5JUCIVUEA3MGJ426G4OX
+print_url: https://bry-sharland-star-wars-store.square.site/product/dorovio-bold/BM4JRTY77OZK5HF7EMC4RUBA
 ---
