@@ -8,4 +8,5 @@ dimensions: ''
 description: ''
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/sword-of-the-jedi-and-her-master/SPGCIJZBN2JZVVYH5DOXL4ZR
 ---
