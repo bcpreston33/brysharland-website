@@ -15,7 +15,7 @@
         const seed=String(x.title||'')+'|'+String(x.image||'');
         let hash=2166136261;
         for(let j=0;j<seed.length;j++){hash=Math.imul(hash^seed.charCodeAt(j),16777619)}
-        b.style.setProperty('--art-color',palette[((hash>>>0)+index)%palette.length]);b.className='art';b.type='button';b.dataset.full=x.image;b.dataset.title=x.title;b.dataset.year=x.year||'';b.dataset.medium=x.medium||'';b.dataset.dimensions=x.dimensions||'';b.dataset.description=/^description goes here\.?$/i.test(String(x.description||'').trim())?'':(x.description||'');b.dataset.printUrl=x.print_url||'';b.dataset.additionalImages=JSON.stringify(x.additional_images||[]);
+        b.style.setProperty('--art-color',palette[((hash>>>0)+index)%palette.length]);b.className='art';b.type='button';b.dataset.full=x.image;b.dataset.title=x.title;b.dataset.year=x.year||'';b.dataset.medium=x.medium||'';b.dataset.dimensions=x.dimensions||'';b.dataset.description=/^description goes here\.?$/i.test(String(x.description||'').trim())?'':(x.description||'');b.dataset.printUrl=x.print_url||'';b.dataset.originalUrl=x.original_url||'';b.dataset.additionalImages=JSON.stringify(x.additional_images||[]);
         const im=document.createElement('img');im.src=x.image;im.alt=x.title;im.loading='lazy';
         const info=document.createElement('div');info.className='info';const title=document.createElement('strong');title.textContent=x.title;
         const details=document.createElement('small');details.textContent=[x.medium,x.dimensions,x.year].filter(Boolean).join(' · ');
@@ -67,6 +67,10 @@ function setupArtworkLightbox(){
     pos=linkPattern.lastIndex;
    }
    d.append(document.createTextNode(desc.slice(pos)));caption.append(d);
+  }
+  const originalUrl=item.dataset.originalUrl||'';
+  if(/^https?:\/\//i.test(originalUrl)){
+   const buyOriginal=document.createElement('a');buyOriginal.className='artwork-original-link';buyOriginal.href=originalUrl;buyOriginal.target='_blank';buyOriginal.rel='noopener noreferrer';buyOriginal.textContent='Buy Original Artwork';buyOriginal.setAttribute('aria-label','Buy the original artwork: '+(item.dataset.title||'this artwork')+' (opens new tab)');caption.append(buyOriginal);
   }
   const url=item.dataset.printUrl||'';
   if(/^https?:\/\//i.test(url)){
