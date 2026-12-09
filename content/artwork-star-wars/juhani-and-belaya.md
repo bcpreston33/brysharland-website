@@ -11,4 +11,5 @@ description: Jedi Guardians of the Old Republic, they were the very first gay ch
 featured: false
 order: ''
 additional_images: []
+print_url: https://bry-sharland-star-wars-store.square.site/product/juhani-and-belaya/GL6AYK5AUMOLLWOGPJ4HMB6M
 ---
