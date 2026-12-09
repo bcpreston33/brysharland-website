@@ -10,4 +10,5 @@ description: The cutest hero in all of Star Wars and the one who had to go throu
   for the New Republic after escaping Endor with Wilford Brimley.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/reunited-cindel-and-catarine-towani/W2SEG6TG6KUF7ZMPGYRCAWZB
 ---
