@@ -57,6 +57,11 @@ content:
     type: string
     description: Paste the direct store product URL when a print is available. Leave blank to hide the outlined Buy a
       Print button in the artwork viewer.
+  - name: original_url
+    label: Original artwork purchase link (optional)
+    type: string
+    description: Paste the direct store product URL when the original artwork is available. Leave blank to hide the
+      outlined Buy Original Artwork button in the artwork viewer.
   - name: order
     label: 02 · GALLERY DISPLAY / Display order
     type: number
@@ -115,6 +120,11 @@ content:
     type: string
     description: Paste the direct store product URL when a print is available. Leave blank to hide the outlined Buy a
       Print button in the artwork viewer.
+  - name: original_url
+    label: Original artwork purchase link (optional)
+    type: string
+    description: Paste the direct store product URL when the original artwork is available. Leave blank to hide the
+      outlined Buy Original Artwork button in the artwork viewer.
   - name: order
     label: 02 · GALLERY DISPLAY / Display order
     type: number
@@ -173,6 +183,11 @@ content:
     type: string
     description: Paste the direct store product URL when a print is available. Leave blank to hide the outlined Buy a
       Print button in the artwork viewer.
+  - name: original_url
+    label: Original artwork purchase link (optional)
+    type: string
+    description: Paste the direct store product URL when the original artwork is available. Leave blank to hide the
+      outlined Buy Original Artwork button in the artwork viewer.
   - name: order
     label: 02 · GALLERY DISPLAY / Display order
     type: number
@@ -231,6 +246,11 @@ content:
     type: string
     description: Paste the direct store product URL when a print is available. Leave blank to hide the outlined Buy a
       Print button in the artwork viewer.
+  - name: original_url
+    label: Original artwork purchase link (optional)
+    type: string
+    description: Paste the direct store product URL when the original artwork is available. Leave blank to hide the
+      outlined Buy Original Artwork button in the artwork viewer.
   - name: order
     label: 02 · GALLERY DISPLAY / Display order
     type: number
