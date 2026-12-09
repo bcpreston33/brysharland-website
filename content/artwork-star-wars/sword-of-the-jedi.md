@@ -11,4 +11,5 @@ description: Study of Jaina at 40 years old. Jedi Council member and Sword of th
   of us grew up with and desperately miss.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/sword-of-the-jedi/2UDR2D5PFK2T2MSNO4PSS4ZS
 ---
