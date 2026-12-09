@@ -11,4 +11,5 @@ description: Here is my version—A bloodied Mace Windu, leader of the Jedi Orde
   and an SOS signal is sent out for help, the same that sends Senator Bail Organa rushing to the temple.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/escape-from-the-temple/QGMCD4DNDCH4O32BEJ5Q3VXL
 ---
