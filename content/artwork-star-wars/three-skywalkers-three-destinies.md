@@ -10,4 +10,5 @@ description: Three Skywalkers. Three cousins. Three drastically different destin
   so that the Expanded Universe stories can continue with their original writers and artists.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/three-skywalkers-three-destinies/QFSSQRUNF73SC5GO4B37GXWN
 ---
