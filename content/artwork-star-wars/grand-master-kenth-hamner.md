@@ -9,4 +9,5 @@ description: Kenth was made Jedi Grand Master during Luke’s exile from Corusca
   time for the order.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/grand-master-kenth-hamner/TN4ZZ7DS4QVJEHPK72G57VCO
 ---
