@@ -12,4 +12,5 @@ description: 'She always exuded this incredible elegance and worldly realism and
   sadly was unfulfilled for me outside of comics, games, and sometimes shows.'
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/the-dark-woman/FQ6KC76PAWZYBTIMXP23S4ZX
 ---
