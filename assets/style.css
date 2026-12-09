@@ -176,6 +176,8 @@ body.artwork-viewer-open{overflow:hidden}
 .lightbox .caption-description{margin-top:16px;color:#cbbdce;font-size:14px}
 .lightbox .caption-count{margin-top:24px;color:#a89aac;font-size:12px}
 .lightbox .artwork-print-link{display:inline-block;width:max-content;max-width:100%;margin-top:24px;padding:11px 17px;border:1.5px solid var(--cyan);color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:background .2s,color .2s}
+.lightbox .artwork-original-link{display:inline-block;width:max-content;max-width:100%;margin-top:24px;margin-right:10px;padding:11px 17px;border:1.5px solid var(--pink);color:var(--pink);font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:background .2s,color .2s}
+.lightbox .artwork-original-link:hover,.lightbox .artwork-original-link:focus-visible{background:var(--pink);color:#09080c}
 .lightbox .artwork-print-link:hover,.lightbox .artwork-print-link:focus-visible{background:var(--cyan);color:#09080c}
 .lightbox button{z-index:2}.lightbox .close{top:12px;right:24px}.lightbox .prev{left:15px}.lightbox .next{right:15px}
 @media(max-width:800px){.lightbox{padding:58px 42px 28px;align-items:flex-start}.lightbox figure{grid-template-columns:1fr;gap:12px;max-width:600px;margin:auto}.lightbox figure>img{max-height:56dvh}.lightbox figcaption{padding:8px 0 30px}.lightbox .prev{left:2px}.lightbox .next{right:2px}}
