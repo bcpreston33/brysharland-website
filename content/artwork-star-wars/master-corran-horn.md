@@ -9,4 +9,5 @@ description: A character that reminds me of birthdays and going to Bradlee’s t
   Jedi Council member, rogue squadron ace pilot, and owner of a super unique dual phase lightsaber going from purple to silver
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/master-corran-horn/V7LR54663NZRNZQFB4GXQ2BT
 ---
