@@ -13,4 +13,5 @@ featured: false
 order: ''
 additional_images:
 - /assets/uploads/Star Wars/star-wars-full-cover-2-lr.jpg
+print_url: https://bry-sharland-star-wars-store.square.site/product/tales-from-the-outlander-club-front-cover/LS5FOHFFOVAQSS6IZG2A7SFO
 ---
