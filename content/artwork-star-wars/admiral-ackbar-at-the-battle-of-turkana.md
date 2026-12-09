@@ -16,5 +16,5 @@ description: >-
   her own father for obvious reasons. He took a shine to her youngest son
   Anakin. Though he did not have any of his own children, he was very proud of
   his pilot niece Jesmin, and other niece Cilghal who was a Jedi healer.
-print_url: https://bry-sharland-star-wars-store.square.site/product/admiral-ackbar-at-the-battle-of-turkana/ZN3AIKBE6344P4XYIVM2N2FI?cp=true&sa=false&sbp=false&q=false&category_id=AAVQ5JUCIVUEA3MGJ426G4OX
+print_url: https://bry-sharland-star-wars-store.square.site/product/admiral-ackbar-at-the-battle-of-turkana/ZN3AIKBE6344P4XYIVM2N2FI
 ---
