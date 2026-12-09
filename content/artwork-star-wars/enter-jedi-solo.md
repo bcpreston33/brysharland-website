@@ -8,4 +8,5 @@ description: Jaina Solo and Darth Caedus, formerly Jacen Solo.
 featured: false
 order: ''
 additional_images: []
+print_url: https://bry-sharland-star-wars-store.square.site/product/enter-jedi-solo/2V73MCBMV5RO7FTDXUKG6JLI
 ---
