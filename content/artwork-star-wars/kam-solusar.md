@@ -12,4 +12,5 @@ description: Kam was one of the first Jedi I ever knew about, having started wit
 featured: false
 order: ''
 additional_images: []
+print_url: https://bry-sharland-star-wars-store.square.site/product/kam-solusar/WBHEMCO7ERPJ2BWBB4NJLZRW
 ---
