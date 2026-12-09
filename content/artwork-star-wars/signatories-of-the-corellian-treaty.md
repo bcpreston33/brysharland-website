@@ -11,4 +11,5 @@ description: The three founders of the Alliance to Restore the Republic, Senator
   and men and women equally.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/signatories-of-the-corellian-treaty/4AFOF6I435XYADXLSSTQARCF
 ---
