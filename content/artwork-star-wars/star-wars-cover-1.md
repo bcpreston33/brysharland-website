@@ -13,4 +13,5 @@ featured: false
 order: ''
 additional_images:
 - /assets/uploads/Star Wars/star-wars-full-cover-1-lr.jpg
+print_url: https://bry-sharland-star-wars-store.square.site/product/tales-from-the-boonta-eve-classic-front-cover/RGQCNG6RLGQFXEMGFJD77RU3
 ---
