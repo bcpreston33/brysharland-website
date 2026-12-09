@@ -13,4 +13,5 @@ description: Goran Beviin and Medrit Vasur; Mandalorians, husbands, parents to a
   brother Darth Caedus.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/goran-beviin-and-medrit-vasur/NIXJD24DZV5GXFUTHQN77GX5
 ---
