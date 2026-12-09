@@ -8,4 +8,5 @@ dimensions: ''
 description: ''
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/luke-ben-and-mara/7G73TIFQXCD7CE23KXQK2KPB
 ---
