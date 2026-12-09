@@ -9,4 +9,5 @@ description: The brash Jedi, friend of Kyp Durron, whose last stand against the 
   stands as one of the great moments of The New Jedi Order.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/last-stand-of-ganner-rhysode/TOQB5LQWAKTXH2KPQR4ZKLLK
 ---
