@@ -11,4 +11,5 @@ description: Niece of Admiral Ackbar, Jesmin had a hard time finding a starfight
   I could find? I will continue to bring light to deserving and under appreciated characters.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/jesmin-ackbar/45YD4NKIG6MOLFV6PK7XSJE2
 ---
