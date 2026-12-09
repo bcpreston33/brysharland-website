@@ -9,4 +9,5 @@ description: Master Plo and Ahsoka’s reunion at Luke’s Jedi Academy on Yavin
 featured: false
 order: ''
 additional_images: []
+print_url: https://bry-sharland-star-wars-store.square.site/product/master-plo-and-little-soka-/PTJM7GMU6EZCC2BPACHB5J33
 ---
