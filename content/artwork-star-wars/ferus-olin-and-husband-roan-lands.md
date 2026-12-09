@@ -12,4 +12,5 @@ description: Jedi Knight turned Rebel Ferus Olin and his husband Roan Lands. The
 featured: false
 order: ''
 additional_images: []
+print_url: https://bry-sharland-star-wars-store.square.site/product/ferus-olin-and-husband-roan-lands/D2NAGDDZURVC3JRZZ74OGWBH
 ---
