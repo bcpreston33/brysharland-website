@@ -10,5 +10,5 @@ description: >-
   after the Jedi purge. He later came out of exile to help fight for the
   Alliance to Restore the Republic. His final battle was to save Princess Leia
   Organa from Darth Vader while on a mission together.
-print_url: https://bry-sharland-star-wars-store.square.site/product/echuu-shen-jon/WSWPLIM2NTUH6ZUKFSNUB4MK?cp=true&sa=false&sbp=false&q=false&category_id=AAVQ5JUCIVUEA3MGJ426G4OX
+print_url: https://bry-sharland-star-wars-store.square.site/product/echuu-shen-jon/WSWPLIM2NTUH6ZUKFSNUB4MK
 ---
