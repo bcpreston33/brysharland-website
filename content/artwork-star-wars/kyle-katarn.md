@@ -10,4 +10,5 @@ description: The one, the only, Kyle Katarn. Rebel agent, hero, Jedi Master and 
 featured: false
 order: ''
 additional_images: []
+print_url: https://bry-sharland-star-wars-store.square.site/product/kyle-katarn/JAFDDBEBNECUJTU2CB4NW3GT
 ---
