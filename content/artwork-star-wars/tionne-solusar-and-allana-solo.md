@@ -13,4 +13,5 @@ description: Tionne Solusar, one of the head teachers and historians of the New 
 featured: false
 order: ''
 additional_images: []
+print_url: https://bry-sharland-star-wars-store.square.site/product/tionne-solusar-and-allana-solo/V3DYMGTWWBIZ76R5CUO322NC
 ---
