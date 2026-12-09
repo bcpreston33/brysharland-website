@@ -13,4 +13,5 @@ featured: false
 order: ''
 additional_images:
 - /assets/uploads/Star Wars/star-wars-full-cover-3-lr.jpg
+print_url: https://bry-sharland-star-wars-store.square.site/product/tales-from-the-galaxies-opera-house-front-cover/XPOS7GX6USWRXX74ZVQ2T3FZ
 ---
