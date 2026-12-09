@@ -11,4 +11,5 @@ description: Victory at Endor! General Madine and his First Officer led The Inde
   Executor crashes to its doom.
 featured: false
 order: ''
+print_url: https://bry-sharland-star-wars-store.square.site/product/victory-at-endor-/5X5MAFNWK5PRHHJ7YB6ZHGR
 ---
