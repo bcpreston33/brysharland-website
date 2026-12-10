@@ -69,6 +69,7 @@ artwork_sequence: |-
   Tales from the Galaxies Opera House Front Cover
   Tales from the Outlander Club Front Cover
   Tionne Solusar and Allana Solo
+  The Burden of My Name
 intro_brush: explore the (expanded) universe
 intro_brush_color: pink
 eyebrow_color: orange
