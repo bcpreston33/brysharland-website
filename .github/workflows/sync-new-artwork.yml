@@ -32,11 +32,10 @@ jobs:
 
       - name: Add new artwork titles and original dates to CMS gallery settings
         env:
-          BEFORE: ${{ github.event.before }}
-          AFTER: ${{ github.sha }}
+          BEFORE: \${{ github.event.before }}
+          AFTER: \${{ github.sha }}
         run: |
           python <<'PY'
-          import datetime
           import os
           import re
           import subprocess
@@ -64,20 +63,20 @@ jobs:
           for name in added:
               path = root / name
               raw = path.read_text(encoding="utf-8-sig")
-              match = re.match(r"^---\\s*\\n(.*?)\\n---(?:\\s*\\n|$)", raw, re.S)
+              match = re.match(r"^---\s*\n(.*?)\n---(?:\s*\n|$)", raw, re.S)
               if not match:
                   continue
               data = yaml.safe_load(match.group(1)) or {}
               if not isinstance(data, dict) or not str(data.get("title") or "").strip():
                   continue
-              title = str(data["title"]).strip().replace("\\r", " ").replace("\\n", " ")
+              title = str(data["title"]).strip().replace("\r", " ").replace("\n", " ")
               category = category_map.get(path.parent.name)
               if not category:
                   continue
 
               settings = root / "content" / "gallery-pages" / f"{category}.md"
               settings_text = settings.read_text(encoding="utf-8-sig")
-              frontmatter = re.match(r"^---\\s*\\n(.*?)\\n---(?:\\s*\\n|$)", settings_text, re.S)
+              frontmatter = re.match(r"^---\s*\n(.*?)\n---(?:\s*\n|$)", settings_text, re.S)
               if not frontmatter:
                   raise SystemExit(f"Missing valid gallery settings frontmatter: {settings}")
 
@@ -86,22 +85,22 @@ jobs:
               if title.casefold() not in {line.strip().casefold() for line in sequence.splitlines()}:
                   lines = settings_text.splitlines()
                   key_index = next((i for i, line in enumerate(lines)
-                                    if re.match(r"^artwork_sequence:\\s*\\|[-+]?\\s*$", line)), None)
+                                    if re.match(r"^artwork_sequence:\s*\|[-+]?\s*$", line)), None)
                   if key_index is None:
                       raise SystemExit(f"Could not find artwork_sequence in {settings}")
                   insert_at = key_index + 1
                   while insert_at < len(lines) and (
-                      not lines[insert_at].strip() or lines[insert_at].startswith((" ", "\\t"))
+                      not lines[insert_at].strip() or lines[insert_at].startswith((" ", "\t"))
                   ):
                       insert_at += 1
                   lines.insert(insert_at, "  " + title)
-                  settings_text = "\\n".join(lines) + "\\n"
+                  settings_text = "\n".join(lines) + "\n"
                   settings.write_text(settings_text, encoding="utf-8")
                   changed.add(str(settings))
                   print(f"Added '{title}' to {settings}")
 
-              # Store the original creation date in frontmatter, hidden from the
-              # CMS form so the user never has to enter or maintain it.
+              # Keep the original creation date in frontmatter, hidden from
+              # the CMS form so the user never has to enter or maintain it.
               if not data.get("published_on"):
                   history = subprocess.check_output(
                       ["git", "log", "--follow", "--diff-filter=A", "--format=%aI", "--", name],
@@ -110,9 +109,9 @@ jobs:
                   if history:
                       date = history[-1][:10]
                       updated_raw = raw[:match.end()]
-                      if not updated_raw.endswith("\\n"):
-                          updated_raw += "\\n"
-                      updated_raw += f"published_on: \"{date}\"\\n"
+                      if not updated_raw.endswith("\n"):
+                          updated_raw += "\n"
+                      updated_raw += f"published_on: \"{date}\"\n"
                       updated_raw += raw[match.end():]
                       path.write_text(updated_raw, encoding="utf-8")
                       changed.add(str(path))
