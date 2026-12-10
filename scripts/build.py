@@ -890,5 +890,9 @@ for target in DIST.glob('*.html'):
 BRY_ARROW_MARKUP = '<svg class="bry-arrow" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="square" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M5 19 L19 5 M7 5 H19 V17" /></svg>'
 for target in DIST.glob('*.html'):
     page = target.read_text(encoding='utf-8')
+    # Use the uploaded site icon on every page so browsers show the same favicon
+    # regardless of which page a visitor opens first.
+    if 'rel="icon"' not in page:
+        page = page.replace('</head>', '<link rel="icon" type="image/png" href="/assets/favicon.png">\\n</head>', 1)
     page = page.replace('↗', BRY_ARROW_MARKUP).replace('→', BRY_ARROW_MARKUP)
     target.write_text(page, encoding='utf-8')
