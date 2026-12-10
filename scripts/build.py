@@ -9,9 +9,37 @@ DIST.mkdir()
 for p in ROOT.glob('*.html'):shutil.copy2(p,DIST/p.name)
 shutil.copytree(ROOT/'assets',DIST/'assets',ignore=shutil.ignore_patterns('artwork.json'))
 def first_added_date(path):
-    """Git tracks the original creation commit, not later edits."""
+    """Return the original GitHub creation date, even in a shallow Cloudflare checkout."""
     rel=str(path.relative_to(ROOT))
+    # Cloudflare Pages may provide only shallow Git history. Query the public
+    # repository's path history first so later edits never reset the 30-day timer.
     try:
+        import urllib.request, urllib.parse
+        url='https://api.github.com/repos/bcpreston33/brysharland-website/commits?path='+urllib.parse.quote(rel,safe='/')+'&per_page=100'
+        commits=[]
+        page=1
+        while True:
+            request=urllib.request.Request(
+                url+'&page='+str(page),
+                headers={'Accept':'application/vnd.github+json','User-Agent':'brysharland-site-build'}
+            )
+            with urllib.request.urlopen(request,timeout=12) as response:
+                batch=json.loads(response.read().decode('utf-8'))
+            if not batch:break
+            commits.extend(batch)
+            if len(batch)<100:break
+            page+=1
+        if commits:
+            oldest=min(commits,key=lambda commit:commit.get('commit',{}).get('author',{}).get('date','9999'))
+            created=oldest.get('commit',{}).get('author',{}).get('date','')
+            if created:return created[:10]
+    except Exception as exc:
+        print(f'Warning: GitHub creation-date lookup failed for {rel}: {exc}')
+    # Fall back to local history only when the API is unavailable.
+    try:
+        shallow=subprocess.check_output(['git','-C',str(ROOT),'rev-parse','--is-shallow-repository'],stderr=subprocess.DEVNULL,text=True,timeout=5).strip()
+        if shallow=='true':
+            subprocess.run(['git','-C',str(ROOT),'fetch','--unshallow','origin'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=20,check=False)
         output=subprocess.check_output(['git','-C',str(ROOT),'log','--follow','--diff-filter=A','--format=%aI','--',rel],stderr=subprocess.DEVNULL,text=True,timeout=8).strip()
         if output:return output.splitlines()[-1][:10]
     except (OSError,subprocess.SubprocessError):pass
