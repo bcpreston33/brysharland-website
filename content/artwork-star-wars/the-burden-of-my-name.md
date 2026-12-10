@@ -1,5 +1,6 @@
 ---
 title: The Burden of My Name
+published_on: "2026-12-10"
 image: /assets/uploads/the-burden-of-my-name-LR.jpg
 year: "2026"
 medium: Prismacolor Pencil on Paper
