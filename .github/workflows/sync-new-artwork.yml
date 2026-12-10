@@ -108,11 +108,7 @@ jobs:
                   ).strip().splitlines()
                   if history:
                       date = history[-1][:10]
-                      updated_raw = raw[:match.end()]
-                      if not updated_raw.endswith("\n"):
-                          updated_raw += "\n"
-                      updated_raw += f"published_on: \"{date}\"\n"
-                      updated_raw += raw[match.end():]
+                      updated_raw = raw[:match.end(1)] + f"\npublished_on: \"{date}\"" + raw[match.end(1):]
                       path.write_text(updated_raw, encoding="utf-8")
                       changed.add(str(path))
                       print(f"Set original published_on date for '{title}': {date}")
