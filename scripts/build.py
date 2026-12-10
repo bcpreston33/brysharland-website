@@ -893,6 +893,6 @@ for target in DIST.glob('*.html'):
     # Use the uploaded site icon on every page so browsers show the same favicon
     # regardless of which page a visitor opens first.
     if 'rel="icon"' not in page:
-        page = page.replace('</head>', '<link rel="icon" type="image/png" href="/assets/favicon.png">\\n</head>', 1)
+        page = page.replace('</head>', '<link rel="icon" type="image/png" href="/assets/favicon.png">\n</head>', 1)
     page = page.replace('↗', BRY_ARROW_MARKUP).replace('→', BRY_ARROW_MARKUP)
     target.write_text(page, encoding='utf-8')
