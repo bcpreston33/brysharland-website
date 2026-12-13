@@ -4,6 +4,7 @@ eyebrow: Artwork / Queer
 title: Queer
 description: Artwork featuring some of my favorite singers, actors, and people!
 artwork_sequence: |-
+  Shane and Ilya
   Bentley
   Bentley Robles
   Cain Culto | cain-culto-3
@@ -21,7 +22,6 @@ artwork_sequence: |-
   Olly Alexander | olly-alexander
   Olly Alexander | olly-alexander-2
   Scott and Kip
-  Shane and Ilya
   Simon and Wilhelm
   Tom Aspaul
   Tsatsamis
