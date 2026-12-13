@@ -4,6 +4,7 @@ eyebrow: Artwork / Various
 title: Various
 description: Nintendo, pop culture, random things in my head...
 artwork_sequence: |-
+  Return of Kraid
   Are you feeling lucky, hippie?
   Bayonetta Christmas Shopping
   Billie Holiday 2021
@@ -22,7 +23,6 @@ artwork_sequence: |-
   Metroid Dread
   Metroid Prime 4: Beyond
   Patron
-  Return of Kraid
   Ripley
   Star Fox Forever
   Star Tropics III
