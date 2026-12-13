@@ -5,7 +5,6 @@ title: Various
 description: Nintendo, pop culture, random things in my head...
 artwork_sequence: |-
   Return of Kraid
-  Are you feeling lucky, hippie?
   Bayonetta Christmas Shopping
   Billie Holiday 2021
   Cover Art For Love, Death, and Other Surprises
@@ -31,6 +30,7 @@ artwork_sequence: |-
   The Green Knight
   Under the Dappled Tree Again
   Under the Sun Dappled
+  Are you feeling lucky, hippie?
 intro_brush: EXPLORE VARIOUS ART
 intro_brush_color: pink
 title_color: purple
