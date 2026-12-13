@@ -4,17 +4,17 @@ eyebrow: ARTWORK / STAR WARS
 title: STAR WARS
 description: My Star Wars artwork through the years, mostly expanded universe stuff!
 artwork_sequence: |-
+  Darth Krayt and Luke Skywalker Vs. Abeloth
+  Admiral Ackbar at the Battle of Turkana
+  For the New Republic and the New Jedi Order!
   Aayla Secura
   Kit Fisto
   Ackmena
-  Admiral Ackbar at the Battle of Turkana
   Anakin Solo and Tahiri Veila
-  Darth Krayt and Luke Skywalker Vs. Abeloth
   Dorovio Bold
   Echuu Shen-Jon
   Escape from the Temple
   Finn Galfridian
-  For the New Republic and the New Jedi Order!
   General Ann Bernessa
   Goran Beviin and Medrit Vasur
   Grand Master Kenth Hamner
