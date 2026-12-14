@@ -7,13 +7,18 @@ artwork_sequence: |-
   Darth Krayt and Luke Skywalker Vs. Abeloth
   Admiral Ackbar at the Battle of Turkana
   For the New Republic and the New Jedi Order!
+  The Dark Woman
+  The One Below
+  It was foolish of you to come here tonight
+  Rogue Leader, standing by
   Aayla Secura
   Kit Fisto
+  Escape from the Temple
+  The Burden of My Name
   Ackmena
   Anakin Solo and Tahiri Veila
   Dorovio Bold
   Echuu Shen-Jon
-  Escape from the Temple
   Finn Galfridian
   General Ann Bernessa
   Goran Beviin and Medrit Vasur
@@ -21,7 +26,6 @@ artwork_sequence: |-
   Heir to the Empire: Interlude
   Hello, old friend. So long, has it been.
   Ika Sulko
-  It was foolish of you to come here tonight
   Jacen and Jaina
   Jesmin Ackbar
   Kleya Marki and Jan Ors
@@ -32,7 +36,6 @@ artwork_sequence: |-
   Master Tholme
   Nat Skywalker
   Reunited: Cindel and Catarine Towani
-  Rogue Leader, standing by
   Signatories of the Corellian Treaty
   Sila Kott
   Sword of the Jedi
@@ -40,11 +43,9 @@ artwork_sequence: |-
   T'ra Saa
   Tenel Ka and Jacen Solo
   Tenel Ka Djo
-  The Dark Woman
   The Gift
   The Graduation of Cindel Towani
   The Moff and The Inquisitor
-  The One Below
   The Wedding of Leia and Han
   Thisss one would like a word, Abeloth
   Thrawn and Pelleaon
@@ -69,7 +70,6 @@ artwork_sequence: |-
   Tales from the Galaxies Opera House Front Cover
   Tales from the Outlander Club Front Cover
   Tionne Solusar and Allana Solo
-  The Burden of My Name
 intro_brush: explore the (expanded) universe
 intro_brush_color: pink
 eyebrow_color: orange
