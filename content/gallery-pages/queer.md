@@ -25,6 +25,7 @@ artwork_sequence: |-
   Simon and Wilhelm
   Tom Aspaul
   Tsatsamis
+  Ode to Tsatsamis
   Wiccan
   Yavin
   Zee Machine
