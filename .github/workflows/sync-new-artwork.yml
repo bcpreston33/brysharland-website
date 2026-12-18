@@ -32,8 +32,8 @@ jobs:
 
       - name: Add new artwork titles and original dates to CMS gallery settings
         env:
-          BEFORE: \${{ github.event.before }}
-          AFTER: \${{ github.sha }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
         run: |
           python <<'PY'
           import os
