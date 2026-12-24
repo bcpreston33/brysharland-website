@@ -4,32 +4,32 @@ eyebrow: Artwork / Various
 title: Various
 description: Nintendo, pop culture, random things in my head...
 artwork_sequence: |-
+  Metroid Dread
+  Metroid Prime 4: Beyond
   Return of Kraid
-  Bayonetta Christmas Shopping
-  Billie Holiday 2021
-  Cover Art For Love, Death, and Other Surprises
   David Lynch
+  Bayonetta Christmas Shopping
+  Jeff Buckley
+  Billie Holiday 2021
+  The Green Knight
+  Hands OFF the KID!
+  Under the Dappled Tree Again
+  Under the Sun Dappled
+  Cover Art For Love, Death, and Other Surprises
+  Storm
+  I Vote Yes!
+  Patron
+  Ripley
+  Joyless Endeavor
   Deku Link and Tatl
   Earthbound 2 box
   For the Frog the Bell Tolls II box
-  Hands OFF the KID!
-  I Vote Yes!
   Indianapolis
-  Jeff Buckley
-  Joyless Endeavor
   Jubilee
   Mach Rider 2 box
-  Metroid Dread
-  Metroid Prime 4: Beyond
-  Patron
-  Ripley
   Star Fox Forever
   Star Tropics III
   Star Tropics III box
-  Storm
-  The Green Knight
-  Under the Dappled Tree Again
-  Under the Sun Dappled
   Are you feeling lucky, hippie?
 intro_brush: EXPLORE VARIOUS ART
 intro_brush_color: pink
